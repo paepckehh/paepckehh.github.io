@@ -30,7 +30,7 @@ Almost every project subdir's `index.html` contains a line like:
 
 This is the **only** mechanism wiring the vanity domain to GitHub. Do **not** remove or alter this tag when editing a project page — breaking it breaks `go install paepcke.de/<project>@...` for users. If renaming/adding a project, keep the format exactly: `paepcke.de/<project> git https://github.com/paepckehh/<project>`.
 
-The handful of subdirs **without** a `go-import` tag are non-Go or special pages: `contact/`, `img/`, `nixos/` (just a link page), `nutseu/` (legacy page whose docs/repo rows point at idme; it has no repo or module of its own, and a go-import prefix would have to match `paepcke.de/nutseu` to be usable at all), `readme/` (client-side README viewer), `repo.signatures/`, `repo.sigs/`, `res/`, `squidr-examples/`.
+The handful of subdirs **without** a `go-import` tag are non-Go or special pages: `contact/`, `img/`, `nixos/` (just a link page), `nutseu/` (legacy page with no external links; it has no repo or module of its own, and a go-import prefix would have to match `paepcke.de/nutseu` to be usable at all), `readme/` (client-side README viewer), `repo.signatures/`, `repo.sigs/`, `res/`, `squidr-examples/`.
 
 ## Directory layout
 
