@@ -45,7 +45,7 @@
     var seen = {};
     root.querySelectorAll('h1,h2,h3,h4,h5,h6').forEach(function (h) {
       var base = slugify(h.textContent) || 'section';
-      var id = base, n = 1;
+      var id = base, n = 0;
       while (seen[id] !== undefined) { id = base + '-' + (++n); }
       seen[id] = true;
       h.id = id;
@@ -56,7 +56,7 @@
     root.querySelectorAll('img,source,a').forEach(function (el) {
       ['src', 'href'].forEach(function (attr) {
         var v = el.getAttribute(attr);
-        if (!v || /^(https?:|mailto:|#|data:image\/)/i.test(v)) return;
+        if (!v || /^(https?:|\/\/|mailto:|#|data:image\/)/i.test(v)) return;
         if (attr === 'href') {
           el.setAttribute('href', blobBase + v.replace(/^\.\//, ''));
         } else {

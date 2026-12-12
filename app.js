@@ -103,12 +103,16 @@ document.getElementById('list').appendChild(notice);
 }
 notice.textContent = 'no projects match "' + input.value + '"';
 setStatus('<span class="dim">no matches</span>');
-if (active) active.querySelector('.btn')?.classList.remove('is-active');
-active = null;
 } else if (notice) {
 notice.remove();
-if (!active) setStatus('<span class="dim">ready ·</span> <b>' + total + '</b> projects');
-else setStatus('<b>' + active.textContent + '</b> · Enter to open');
+}
+if (active && active.classList.contains('hidden')) {
+active.querySelector('.btn')?.classList.remove('is-active');
+active = null;
+}
+if (total > 0) {
+if (active) setStatus('<b>' + active.textContent + '</b> · Enter to open');
+else setStatus('<span class="dim">ready ·</span> <b>' + total + '</b> projects');
 }
 clearBtn.classList.toggle('show', q.length > 0);
 }
