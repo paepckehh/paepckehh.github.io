@@ -6,6 +6,7 @@
 
 - [Project index](https://paepcke.de/): A-Z directory of all projects, each linking to its landing page.
 - [Impressum / contact](https://paepcke.de/imp.html): German legal disclosure and contact information (same content as [contact page](https://paepcke.de/contact.html)).
+- [AI policy](https://paepcke.de/ai-policy/): humor page with three safety-sign style counters, not a policy document.
 - [security.txt](https://paepcke.de/.well-known/security.txt): RFC 9116 security contact information.
 - [SSH key transparency log](https://paepcke.de/keys): published SSH public keys and signatures (see the `keys` and `gitkeys` projects below).
 

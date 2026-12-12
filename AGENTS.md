@@ -30,7 +30,7 @@ Almost every project subdir's `index.html` contains a line like:
 
 This is the **only** mechanism wiring the vanity domain to GitHub. Do **not** remove or alter this tag when editing a project page — breaking it breaks `go install paepcke.de/<project>@...` for users. If renaming/adding a project, keep the format exactly: `paepcke.de/<project> git https://github.com/paepckehh/<project>`.
 
-The handful of subdirs **without** a `go-import` tag are non-Go or special pages: `contact/`, `img/`, `nixos/` (just a link page), `nutseu/` (legacy page with no external links; it has no repo or module of its own, and a go-import prefix would have to match `paepcke.de/nutseu` to be usable at all), `readme/` (client-side README viewer), `repo.signatures/`, `repo.sigs/`, `res/`, `squidr-examples/`.
+The handful of subdirs **without** a `go-import` tag are non-Go or special pages: `contact/`, `img/`, `ai-policy/` (humor page, linked from the landing-page footer), `nixos/` (just a link page), `nutseu/` (legacy page with no external links; it has no repo or module of its own, and a go-import prefix would have to match `paepcke.de/nutseu` to be usable at all), `readme/` (client-side README viewer), `repo.signatures/`, `repo.sigs/`, `res/`, `squidr-examples/`.
 
 ## Directory layout
 
@@ -52,6 +52,7 @@ IE6RYZ-S3-DLPR3X-RH-QNPPWOXXCB          HQ signature/key blob
 IE6RYZ-S3-DLPR3X-RH-QNPPWOXXCB.signify.pub  signify public key
 <project>/index.html    one landing page per Go project (51 of them)
 keys/                   has both index.html (project page) and the raw `keys` file
+ai-policy/              humor page: three safety-sign counters (code.svg, sandbox.svg, team.svg + own css)
 squidr-examples/        example squidr reports (dns.html, tls.html, url.html)
 readme/index.html       client-side README viewer (?r=<project>) - standard template + /md/ assets
 md/                     vendored renderer libs: marked.min.js, purify.min.js, hljs.min.js,

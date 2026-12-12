@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 410" width="360" height="410" role="img" aria-labelledby="t">
+<title id="t">Safety sign: days without an AI agent fucking up my code repos: 0</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2a2f3a"/>
+<stop offset="1" stop-color="#171b22"/>
+</linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff"/>
+<stop offset="1" stop-color="#dfe3e8"/>
+</linearGradient>
+</defs>
+<rect x="6" y="6" width="348" height="398" rx="14" fill="url(#g)" stroke="#0b0d11" stroke-width="3"/>
+<path d="M20 6h320a14 14 0 0 1 14 14v40H6V20a14 14 0 0 1 14-14z" fill="#c62828"/>
+<g fill="#f9b21b" stroke="#0b0d11" stroke-width="2">
+<circle cx="21" cy="33" r="6"/>
+<circle cx="339" cy="33" r="6"/>
+<circle cx="21" cy="377" r="6"/>
+<circle cx="339" cy="377" r="6"/>
+</g>
+<rect x="38" y="19" width="284" height="28" rx="14" fill="#ffffff"/>
+<text x="180" y="38" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="3" fill="#c62828">AI POLICY SAFETY BOARD</text>
+<g font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="20" text-anchor="middle" fill="#ffffff">
+<text x="180" y="100">DAYS WITHOUT AN</text>
+<text x="180" y="130">AI AGENT FUCKING UP</text>
+<text x="180" y="160">MY CODE REPOS</text>
+</g>
+<rect x="26" y="182" width="308" height="132" rx="10" fill="#0b0d11"/>
+<rect x="32" y="188" width="296" height="120" rx="6" fill="url(#c)"/>
+<path d="M130.5 196v104M229.5 196v104" stroke="#b7bec6" stroke-width="2"/>
+<path d="M32 248h296" stroke="#9aa3ad" stroke-width="2" stroke-dasharray="6 5"/>
+<g fill="#9aa3ad">
+<circle cx="41" cy="198" r="3.5"/>
+<circle cx="319" cy="198" r="3.5"/>
+<circle cx="41" cy="298" r="3.5"/>
+<circle cx="319" cy="298" r="3.5"/>
+</g>
+<g font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="100" text-anchor="middle" fill="#111111">
+<text x="81" y="284">0</text>
+<text x="180" y="284">0</text>
+<text x="279" y="284">0</text>
+</g>
+<g transform="translate(38 326)">
+<rect x="0" y="8" width="38" height="34" rx="8" fill="#798696"/>
+<path d="M19 8C19-3 33-2 36 6" fill="none" stroke="#4a5563" stroke-width="3" stroke-linecap="round"/>
+<circle cx="36" cy="6" r="4" fill="#ff5252"/>
+<circle cx="11" cy="23" r="4.5" fill="#4fc3f7"/>
+<path d="M25 20l8 8M33 20l-8 8" stroke="#4fc3f7" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M12 33q3-4 7 0t7 0" fill="none" stroke="#1b2735" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="50" y="4" width="48" height="34" rx="4" fill="#4a5563"/>
+<rect x="53" y="7" width="42" height="28" rx="2" fill="#1b2735"/>
+<path d="M60 10l10 9-6 7 12 8M70 19l9-7" fill="none" stroke="#ff5252" stroke-width="2" stroke-linejoin="round"/>
+<path d="M44 38h60l8 10H36z" fill="#798696" stroke="#0b0d11" stroke-width="2" stroke-linejoin="round"/>
+</g>
+<g font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" fill-opacity=".75">
+<text x="156" y="352">ALL INCIDENTS MUST BE REPORTED</text>
+<text x="156" y="368">TO THE HUMAN ON DUTY</text>
+</g>
+</svg>
