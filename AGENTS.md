@@ -30,7 +30,7 @@ Almost every project subdir's `index.html` contains a line like:
 
 This is the **only** mechanism wiring the vanity domain to GitHub. Do **not** remove or alter this tag when editing a project page — breaking it breaks `go install paepcke.de/<project>@...` for users. If renaming/adding a project, keep the format exactly: `paepcke.de/<project> git https://github.com/paepckehh/<project>`.
 
-The handful of subdirs **without** a `go-import` tag are non-Go or special pages: `contact/`, `img/`, `nixos/` (just a link page), `repo.signatures/`, `repo.sigs/`, `res/`, `squidr-examples/`.
+The handful of subdirs **without** a `go-import` tag are non-Go or special pages: `contact/`, `img/`, `nixos/` (just a link page), `readme/` (client-side README viewer), `repo.signatures/`, `repo.sigs/`, `res/`, `squidr-examples/`.
 
 ## Directory layout
 
@@ -53,6 +53,9 @@ IE6RYZ-S3-DLPR3X-RH-QNPPWOXXCB.signify.pub  signify public key
 <project>/index.html    one landing page per Go project (51 of them)
 keys/                   has both index.html (project page) and the raw `keys` file
 squidr-examples/        example squidr reports (dns.html, tls.html, url.html)
+readme/index.html       client-side README viewer (?r=<project>) - standard template + /md/ assets
+md/                     vendored renderer libs: marked.min.js, purify.min.js, hljs.min.js,
+                        github-dark.min.css + readme.css, readme.js (self-hosted, no CDN)
 img/                    source images (JPG / Krita .kra)
 res/                    static images referenced by reports (ext/hot/int/lab/scr/uni.png)
 ```
@@ -67,11 +70,12 @@ Every project subpage follows the same hand-written template. Match it exactly w
 - Strict CSP meta on every page: `default-src 'none'; style-src 'self'; img-src 'self'` (landing page adds `script-src 'self'`). No inline styles/scripts on **any** page — the former legacy pages `contact.html`, `contact/`, `repo.sigs/`, `repo.signatures/` were migrated to shared CSS + strict CSP; do not reintroduce `style-src 'unsafe-inline'`.
 - The landing page shows the current release in `<span id="ver">` — update that text (e.g. `v0.1.137`) whenever tagging a new release.
 - `<title>` = project name; `<h1>` = project name.
-- A `<table>` with rows `INSTALL` / `DOCS` / `REPO` / `DOWNLOAD` as applicable:
+- A `<table>` with rows `INSTALL` / `DOCS` / `REPO` / `README` / `DOWNLOAD` as applicable:
   - `INSTALL`: `go install paepcke.de/<project>/cmd/<project>@latest` (only when a CLI binary exists).
   - `DOCS`: `https://pkg.go.dev/paepcke.de/<project>` (only for importable Go libraries).
   - `REPO`: GitHub URL (and a second `REPO`/`MIRROR` row if also on sr.ht).
   - `DOWNLOAD`: GitHub releases URL (only if releases are published).
+  - `README`: internal viewer link `/readme/?r=<project>` — renders the repo's HEAD README.md in the browser (see "README viewer" below; do not link GitHub blob URLs here).
   - Non-Go projects (e.g. `nixos`) only have a `REPO` row.
 - Footer link `<a href="https://paepcke.de"><span class="btn">[ home ]</span></a>`.
 
@@ -82,6 +86,10 @@ Note: the old stray markup in `repo.sigs`/`repo.signatures` (malformed `<tr><td>
 1. Create `<project>/index.html` from the template above (copy a similar existing page, e.g. `aiagent/index.html` for a CLI, `nixos/index.html` for a non-Go repo; keep the `/page.css` link and strict CSP meta).
 2. Add a `<a href="<project>"><span class="btn"><project></span></a>` entry to `index.html` in the correct alphabetical section (`[ A ]`, `[ C ]`, ...). Sections are letter-ranged; place the button in the right group.
 3. No other wiring is needed — GitHub Pages serves the subdir automatically.
+
+## README viewer (`/readme/?r=<project>`)
+
+The README rows on project pages point at the internal viewer, not at GitHub. `readme/index.html` + `md/readme.js` fetch `https://raw.githubusercontent.com/paepckehh/<project>/HEAD/README.md` (CORS-enabled) in the browser and render it GitHub-style with self-hosted libs in `md/`: **marked** (GFM: tables, task lists, strikethrough, autolinks), **DOMPurify** (mandatory sanitization of README content), **highlight.js** (code highlighting, github-dark theme). Relative images/links inside a README are rewritten to the repo's raw/blob HEAD URLs, external links open in a new tab, headings get GitHub-style anchor ids. The page CSP allows `connect-src https://raw.githubusercontent.com` and external README images — do not tighten it back to `img-src 'self'` or READMEs break. When upgrading libs, re-run a jsdom smoke test of the render pipeline (marked → rewrite → DOMPurify → hljs).
 
 ## Root index.html gotchas
 

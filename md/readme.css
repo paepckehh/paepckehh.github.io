@@ -1,0 +1,25 @@
+/* paepcke.de README viewer - adapts github-dark + markdown to site style */
+.md-card{display:block;max-width:980px;margin:0 auto 2.5rem;padding:2rem 2.2rem;text-align:left;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.14);border-radius:16px;backdrop-filter:blur(6px)}
+.markdown-body{color-scheme:dark;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:1.65;color:var(--white);word-wrap:break-word}
+.markdown-body h1,.markdown-body h2,.markdown-body h3,.markdown-body h4,.markdown-body h5,.markdown-body h6{margin:1.6em 0 .6em;font-weight:700;line-height:1.25;border:0}
+.markdown-body h1{font-size:2em;border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:.3em}
+.markdown-body h2{font-size:1.5em;border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:.3em}
+.markdown-body a{color:#a8c7ff;text-decoration:none}
+.markdown-body a:hover{text-decoration:underline;color:#cfe0ff}
+.markdown-body p,.markdown-body ul,.markdown-body ol,.markdown-body blockquote{margin:0 0 1em}
+.markdown-body ul,.markdown-body ol{padding-left:2em}
+.markdown-body li{margin:.25em 0}
+.markdown-body li input[type=checkbox]{margin-right:.45em;vertical-align:middle}
+.markdown-body code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;background:rgba(255,255,255,.14);padding:.15em .4em;border-radius:6px}
+.markdown-body pre{background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:1rem 1.2rem;overflow:auto;margin:0 0 1em}
+.markdown-body pre code{background:none;padding:0;font-size:.85em}
+.markdown-body .hljs{background:transparent;padding:0}
+.markdown-body blockquote{padding:0 1em;color:var(--white-dim);border-left:4px solid rgba(255,255,255,.25);margin:0 0 1em}
+.markdown-body table{border-collapse:collapse;max-width:100%;overflow:auto;margin:0 0 1em;display:block}
+.markdown-body th,.markdown-body td{border:1px solid rgba(255,255,255,.25);padding:.4rem .75rem}
+.markdown-body th{background:rgba(255,255,255,.08)}
+.markdown-body tr:nth-child(2n) td{background:rgba(255,255,255,.04)}
+.markdown-body img{max-width:100%;display:inline-block}
+.markdown-body hr{height:1px;border:0;background:rgba(255,255,255,.25);margin:1.5em 0}
+.markdown-body .md-err{color:var(--white)}
+@media (max-width:640px){.md-card{padding:1.2rem 1rem;border-radius:12px}.markdown-body{font-size:15px}}
