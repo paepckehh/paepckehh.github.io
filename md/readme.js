@@ -53,16 +53,45 @@
   }
 
   function absolutize(root) {
-    root.querySelectorAll('img,source,a').forEach(function (el) {
-      ['src', 'href'].forEach(function (attr) {
+    function resolve(v, base) {
+      try {
+        return new URL(v.replace(/^\/+(?!\/)/, ''), base).href;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function isAbsolute(v) {
+      return /^(https?:|\/\/|mailto:|#|data:)/i.test(v);
+    }
+
+    var BLOB = /^https:\/\/github\.com\/[^/]+\/[^/]+\/blob\//;
+
+    function toRaw(v) {
+      return v.replace(/^https:\/\/github\.com\/([^/]+)\/([^/]+)\/blob\//,
+        'https://raw.githubusercontent.com/$1/$2/');
+    }
+
+    root.querySelectorAll('img,source,a,video').forEach(function (el) {
+      ['src', 'href', 'poster'].forEach(function (attr) {
         var v = el.getAttribute(attr);
-        if (!v || /^(https?:|\/\/|mailto:|#|data:image\/)/i.test(v)) return;
-        if (attr === 'href') {
-          el.setAttribute('href', blobBase + v.replace(/^\.\//, ''));
-        } else {
-          el.setAttribute('src', rawBase + v.replace(/^\.\//, ''));
+        if (!v) return;
+        if (attr !== 'href' && BLOB.test(v)) {
+          el.setAttribute(attr, toRaw(v));
+          return;
         }
+        if (isAbsolute(v)) return;
+        var abs = resolve(v, attr === 'href' ? blobBase : rawBase);
+        if (abs) el.setAttribute(attr, abs);
       });
+      var set = el.getAttribute('srcset');
+      if (!set || /^data:/i.test(set)) return;
+      // shortcut: a srcset holding a data: URL is left untouched, its commas break the split
+      el.setAttribute('srcset', set.split(',').map(function (c) {
+        var parts = c.trim().split(/\s+/);
+        var abs = BLOB.test(parts[0]) ? toRaw(parts[0]) : resolve(parts[0], rawBase);
+        return abs ? [abs].concat(parts.slice(1)).join(' ') : c.trim();
+      }).join(', '));
     });
     root.querySelectorAll('a[href^="http"]').forEach(function (a) {
       a.setAttribute('target', '_blank');
