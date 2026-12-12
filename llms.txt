@@ -19,7 +19,6 @@
 ## AI & code quality tooling
 
 - [aiagent](https://paepcke.de/aiagent/): virtual AI based callcenter agent, process subscription service email request via OpenAI ChatGPT GPT3 davinic03 (api/lib/app). Install: `go install paepcke.de/aiagent/cmd/aiagent@latest`. Docs: https://pkg.go.dev/paepcke.de/aiagent. Repo: https://github.com/paepckehh/aiagent.
-- [aicancel](https://paepcke.de/aicancel/): archived, moved into aiagent. Repo: https://github.com/paepckehh/aicancel.
 - [codereview](https://paepcke.de/codereview/): separate signal from noise for codereviews, optimize code for tracking and compiler (app/lib/api). Install: `go install paepcke.de/codereview/cmd/codereview@latest`. Docs: https://pkg.go.dev/paepcke.de/codereview. Repo: https://github.com/paepckehh/codereview.
 - [codescore](https://paepcke.de/codescore/): rate golang code quality by idiomatic code style violations per LOC (app/lib/api). Install: `go install paepcke.de/codescore/cmd/codescore@latest`. Docs: https://pkg.go.dev/paepcke.de/codescore. Repo: https://github.com/paepckehh/codescore.
 - [omc](https://paepcke.de/omc/): agentic assisted automatic git commit, sign, tag, push with dedicated roles for agent/human; generates a detailed commit message analysis and leaves review & git push to the human only. Install: `go install paepcke.de/omc/cmd/omc@latest`. Docs: https://pkg.go.dev/paepcke.de/omc. Repo: https://github.com/paepckehh/omc.
@@ -34,7 +33,6 @@
 - [keys](https://paepcke.de/keys/): ssh key transparency log, generated via gitkeys. Repo: https://github.com/paepckehh/keys (mirror: https://git.sr.ht/~paepcke/keys).
 - [lockssl](https://paepcke.de/lockssl/): OpenSSL (legacy branch OpenSSL_1_1_1) patchset to remove broken/weak ciphers, remove version leaks and reorder cipher and kex algos. Repo: https://github.com/paepckehh/lockssl.
 - [logsec](https://paepcke.de/logsec/): keep log write / console access after chroot / privilege drop (lib/api). Docs: https://pkg.go.dev/paepcke.de/logsec. Repo: https://github.com/paepckehh/logsec.
-- [mkcert-delux](https://paepcke.de/mkcert-delux/): filippo.io/mkcert contrib showcase-only fork. Install: `go install paepcke.de/mkcert-delux@latest`. Docs: https://pkg.go.dev/paepcke.de/mkcert-delux. Repo: https://github.com/paepckehh/mkcert-delux.
 - [npad](https://paepcke.de/npad/): WebAPP (pastebin) to share, exchange and analyze secrets, keys, certificates and code in a secure way (app/lib/api). Install: `go install paepcke.de/npad/cmd/npad@latest`. Docs: https://pkg.go.dev/paepcke.de/npad. Repo: https://github.com/paepckehh/npad.
 - [repo.signatures](https://paepcke.de/repo.signatures/): signed git repo states as proof / tracker / workaround for the git sha1 issue. Repository currently not public.
 - [repo.sigs](https://paepcke.de/repo.sigs/): selected signed git repo states as proof / tracker (companion of repo.signatures). Repository currently not public.
@@ -50,7 +48,6 @@
 - [dnscache](https://paepcke.de/dnscache/): remove latency and save resources by caching dns entries inside Go instead of hitting the system resolver caches (api/lib). Docs: https://pkg.go.dev/paepcke.de/dnscache. Repo: https://github.com/paepckehh/dnscache.
 - [tlsinfo](https://paepcke.de/tlsinfo/): tool to analyze and troubleshoot TLS connections (app/lib/api). Install: `go install paepcke.de/tlsinfo/cmd/tlsinfo@latest`. Docs: https://pkg.go.dev/paepcke.de/tlsinfo. Repo: https://github.com/paepckehh/tlsinfo.
 - [squidr](https://paepcke.de/squidr/): the infosec companion for your corp / private Squid MitM proxy (app/lib/api). Install: `go install paepcke.de/squidr/cmd/squidr@latest`. Docs: https://pkg.go.dev/paepcke.de/squidr. Repo: https://github.com/paepckehh/squidr. Example reports: https://paepcke.de/squidr-examples/dns.html, https://paepcke.de/squidr-examples/tls.html, https://paepcke.de/squidr-examples/url.html.
-- [sonicrush](https://paepcke.de/sonicrush/): Go module with CLI binary. Install: `go install paepcke.de/sonicrush/cmd/sonicrush@latest`. Repository currently not public.
 
 ## Geospatial, time & location
 
@@ -60,19 +57,6 @@
 - [gpstime](https://paepcke.de/gpstime/): adjust local system time and location via gps (nmea) dongle (usb/serial) (app/lib/api). Install: `go install paepcke.de/gpstime/cmd/gpstime@latest`. Docs: https://pkg.go.dev/paepcke.de/gpstime. Repo: https://github.com/paepckehh/gpstime.
 - [osm2addr](https://paepcke.de/osm2addr/): convert osm data to postal address lookup tables (app/lib/api). Install: `go install paepcke.de/osm2addr/cmd/osm2addr@latest`. Docs: https://pkg.go.dev/paepcke.de/osm2addr. Repo: https://github.com/paepckehh/osm2addr.
 
-## Data conversion libraries (Go, importable)
-
-- [chrony](https://paepcke.de/chrony/): Go library (module `paepcke.de/chrony`). Repository currently not public.
-- [countrycodeint32](https://paepcke.de/countrycodeint32/): Go library mapping country codes to/from int32. Docs: https://pkg.go.dev/paepcke.de/countrycodeint32. Repo: https://github.com/paepckehh/countrycodeint32.
-- [countrycodestring](https://paepcke.de/countrycodestring/): Go library mapping country codes to/from strings. Docs link currently unavailable (pkg.go.dev returns 404 for the released module). Repo: https://github.com/paepckehh/countrycodestring.
-- [firstname](https://paepcke.de/firstname/): evaluate firstnames against several attributes, e.g. male/female, ... (api/lib). Docs: https://pkg.go.dev/paepcke.de/firstname. Repo: https://github.com/paepckehh/firstname.
-- [idme](https://paepcke.de/idme/): Go library (module `paepcke.de/idme`). Repository currently not public.
-- [nutseu](https://paepcke.de/nutseu/): legacy library page. Repository currently not public.
-- [nutsde](https://paepcke.de/nutsde/): Go library (module `paepcke.de/nutsde`). Repository currently not public.
-- [plzdeint32](https://paepcke.de/plzdeint32/): Go library mapping German postal codes (PLZ) to/from int32. Docs: https://pkg.go.dev/paepcke.de/plzdeint32. Repo: https://github.com/paepckehh/plzdeint32.
-- [plzdestring](https://paepcke.de/plzdestring/): Go library mapping German postal codes (PLZ) to/from strings. Docs link currently unavailable (pkg.go.dev returns 404 for the released module paepcke.de/plzdestring; repository HEAD declares module paepcke.de/plzde). Repo: https://github.com/paepckehh/plzdestring.
-- [postaifix](https://paepcke.de/postaifix/): Go library for German postal address fixing (module `paepcke.de/postaifix`). Repository currently not public.
-
 ## Infrastructure, ops & monitoring
 
 - [appliance-builder](https://paepcke.de/appliance-builder/): FreeBSD (security) appliance builder. Repo: https://github.com/paepckehh/appliance-builder.
@@ -80,7 +64,6 @@
 - [lteinfo](https://paepcke.de/lteinfo/): detailed information about your Huawei E3372/E3372v153/E5572C status, connectivity, provider, sim (app/lib/api). Install: `go install paepcke.de/lteinfo/cmd/lteinfo@latest`. Docs: https://pkg.go.dev/paepcke.de/lteinfo. Repo: https://github.com/paepckehh/lteinfo.
 - [matrix-log-chat](https://paepcke.de/matrix-log-chat/): stream (filtered-) log files to a Matrix chat room. Install: `go install paepcke.de/matrix-log-chat@latest`. Docs: https://pkg.go.dev/paepcke.de/matrix-log-chat. Repo: https://github.com/paepckehh/matrix-log-chat.
 - [nixos](https://paepcke.de/nixos/): "your entire company, as a service": NixOS nix flakes (non-Go link page). Repo: https://github.com/paepckehh/nixos.
-- [ocommit](https://paepcke.de/ocommit/): Go CLI for git commit automation. Install: `go install paepcke.de/ocommit/cmd/ocommit@latest`. Docs: https://pkg.go.dev/paepcke.de/ocommit. Repository currently not public.
 - [opnborg](https://paepcke.de/opnborg/): selfhost OPNsense and UniFi configuration management & backup portal (written in Go, usable via webui, CLI tool, daemon, API or Go library). Install: `go install paepcke.de/opnborg/cmd/opnborg@latest`. Docs: https://pkg.go.dev/paepcke.de/opnborg. Repo: https://github.com/paepckehh/opnborg.
 - [solaredge_exporter](https://paepcke.de/solaredge_exporter/): Prometheus SolarEdge exporter. Install: `go install paepcke.de/solaredge_exporter/cmd/solaredge_exporter@latest`. Docs: https://pkg.go.dev/paepcke.de/solaredge_exporter. Repo: https://github.com/paepckehh/solaredge_exporter.
 - [uniex](https://paepcke.de/uniex/): UniFi controller device inventory exporter, analyzes all device and stat records for complete records [mongodb|csv|json] (app/lib/api). Install: `go install paepcke.de/uniex/cmd/uniex@latest`. Docs: https://pkg.go.dev/paepcke.de/uniex. Repo: https://github.com/paepckehh/uniex.
