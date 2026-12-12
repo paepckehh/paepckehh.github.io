@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 410" width="360" height="410" role="img" aria-labelledby="t">
-<title id="t">Safety sign: days I wanted to work without my AI agents: 0</title>
+<title id="t">Safety sign: days I wanted to work without my lovely AI agents: 0</title>
 <defs>
 <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="#2a2f3a"/>
@@ -21,9 +21,9 @@
 <rect x="38" y="19" width="284" height="28" rx="14" fill="#ffffff"/>
 <text x="180" y="38" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="3" fill="#c62828">AI POLICY SAFETY BOARD</text>
 <g font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="20" text-anchor="middle" fill="#ffffff">
-<text x="180" y="100">DAYS I WANTED TO</text>
-<text x="180" y="130">WORK WITHOUT MY</text>
-<text x="180" y="160">AI AGENTS</text>
+<text x="180" y="92">DAYS I WANTED TO</text>
+<text x="180" y="122">WORK WITHOUT MY</text>
+<text x="180" y="152">LOVELY AI AGENTS</text>
 </g>
 <rect x="26" y="182" width="308" height="132" rx="10" fill="#0b0d11"/>
 <rect x="32" y="188" width="296" height="120" rx="6" fill="url(#c)"/>
