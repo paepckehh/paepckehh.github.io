@@ -22,4 +22,16 @@
 .markdown-body img{max-width:100%;display:inline-block}
 .markdown-body hr{height:1px;border:0;background:rgba(255,255,255,.25);margin:1.5em 0}
 .markdown-body .md-err{color:var(--white)}
+.markdown-body .md-alert{margin:0 0 1em;padding:.7rem 1rem;background:rgba(255,255,255,.06);border-left:4px solid rgba(255,255,255,.4);border-radius:6px}
+.markdown-body .md-alert-title{margin:0 0 .35em;font-weight:700}
+.markdown-body .md-alert-note{border-left-color:#a8c7ff}
+.markdown-body .md-alert-tip{border-left-color:#4ade80}
+.markdown-body .md-alert-important{border-left-color:#a78bfa}
+.markdown-body .md-alert-warning{border-left-color:#f59e0b}
+.markdown-body .md-alert-caution{border-left-color:#f87171}
+.md-page header{padding:9vh 1rem 2vh}
+.md-page header h1{font-size:clamp(1.05rem,3vw,1.75rem);letter-spacing:.01em;margin:0;word-break:break-word}
+.markdown-body .md-mermaid{margin:0 0 1em;padding:.8rem;background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.12);border-radius:10px;overflow:auto;text-align:center;white-space:pre;color:var(--white-dim);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85em}
+.markdown-body .md-mermaid-drawn{white-space:normal;color:var(--white)}
+.markdown-body .md-mermaid svg{display:block;max-width:100%;height:auto;margin:0 auto;background:transparent}
 @media (max-width:640px){.md-card{padding:1.2rem 1rem;border-radius:12px}.markdown-body{font-size:15px}}

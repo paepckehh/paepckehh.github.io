@@ -54,9 +54,10 @@ IE6RYZ-S3-DLPR3X-RH-QNPPWOXXCB.signify.pub  signify public key
 keys/                   has both index.html (project page) and the raw `keys` file
 ai-policy/              humor page: three safety-sign counters (code.svg, sandbox.svg, team.svg + own css)
 squidr-examples/        example squidr reports (dns.html, tls.html, url.html)
-readme/index.html       client-side README viewer (?r=<project>) - standard template + /md/ assets
+readme/index.html       client-side markdown viewer (?r=<project>[&doc=ARCHITECTURE]) - standard template + /md/ assets
 md/                     vendored renderer libs: marked.min.js, purify.min.js, hljs.min.js,
-                        github-dark.min.css + readme.css, readme.js (self-hosted, no CDN)
+                        mermaid.min.js (lazy, diagrams only), github-dark.min.css + readme.css,
+                        readme.js (self-hosted, no CDN)
 img/                    source images (JPG / Krita .kra)
 res/                    static images referenced by reports (ext/hot/int/lab/scr/uni.png)
 ```
@@ -77,6 +78,7 @@ Every project subpage follows the same hand-written template. Match it exactly w
   - `REPO`: GitHub URL (and a second `REPO`/`MIRROR` row if also on sr.ht).
   - `DOWNLOAD`: GitHub releases URL (only if releases are published).
   - `README`: internal viewer link `/readme/?r=<project>` — renders the repo's HEAD README.md in the browser (see "README viewer" below; do not link GitHub blob URLs here).
+  - `ARCHITECTURE`: internal viewer link `/readme/?r=<project>&doc=ARCHITECTURE` — only on pages whose repo really has an `ARCHITECTURE.md` (check `https://raw.githubusercontent.com/paepckehh/<project>/HEAD/ARCHITECTURE.md`).
   - Non-Go projects (e.g. `nixos`) only have a `REPO` row.
 - Footer link `<a href="https://paepcke.de"><span class="btn">[ home ]</span></a>`.
 
@@ -90,7 +92,13 @@ Note: the old stray markup in `repo.sigs`/`repo.signatures` (malformed `<tr><td>
 
 ## README viewer (`/readme/?r=<project>`)
 
-The README rows on project pages point at the internal viewer, not at GitHub. `readme/index.html` + `md/readme.js` fetch `https://raw.githubusercontent.com/paepckehh/<project>/HEAD/README.md` (CORS-enabled) in the browser and render it GitHub-style with self-hosted libs in `md/`: **marked** (GFM: tables, task lists, strikethrough, autolinks), **DOMPurify** (mandatory sanitization of README content), **highlight.js** (code highlighting, github-dark theme). Relative images/links inside a README are rewritten to the repo's raw/blob HEAD URLs, external links open in a new tab, headings get GitHub-style anchor ids. The page CSP allows `connect-src https://raw.githubusercontent.com` and external README images — do not tighten it back to `img-src 'self'` or READMEs break. When upgrading libs, re-run a jsdom smoke test of the render pipeline (marked → rewrite → DOMPurify → hljs).
+The README rows on project pages point at the internal viewer, not at GitHub. `readme/index.html` + `md/readme.js` fetch `https://raw.githubusercontent.com/paepckehh/<project>/HEAD/README.md` (CORS-enabled) in the browser and render it GitHub-style with self-hosted libs in `md/`: **marked** (GFM: tables, task lists, strikethrough, autolinks), **DOMPurify** (mandatory sanitization of README content), **highlight.js** (code highlighting, github-dark theme), and **mermaid** for ```` ```mermaid ```` fences. Relative images/links inside a README are rewritten to the repo's raw/blob HEAD URLs, external links open in a new tab, headings get GitHub-style anchor ids, and `> [!NOTE]`-style blockquotes become callouts. The headline reads `<DOC>.md => paepcke.de/<project>`.
+
+The same viewer renders `ARCHITECTURE.md` via `?doc=ARCHITECTURE`; the `[ ARCHITECTURE.md ]` / `[ README.md ]` switch button only appears when the repo really has such a file (probed with a `HEAD` request), and `ARCHITECTURE.md` links inside a document are redirected into the viewer.
+
+Mermaid is vendored as a single UMD bundle and only fetched when a document actually contains a diagram. Two details matter: it is initialised with `securityLevel: 'strict'` and `htmlLabels: false`, and the diagram CSS that mermaid embeds in each generated svg is moved into a constructed stylesheet (`document.adoptedStyleSheets`) instead of an inline `<style>` element, because the readme page keeps its strict CSP (`style-src 'self'`, no `'unsafe-inline'`). Critically, `md/mermaid.min.js` needs no `'unsafe-eval'` — do not replace it with a build that does.
+
+The page CSP allows `connect-src https://raw.githubusercontent.com` and external README images — do not tighten it back to `img-src 'self'` or READMEs break. When upgrading libs, re-run a headless-chrome smoke test of the render pipeline (marked → rewrite → DOMPurify → hljs → mermaid) on a repo with diagrams, e.g. `/readme/?r=yubiguard&doc=ARCHITECTURE`.
 
 ## Root index.html gotchas
 
