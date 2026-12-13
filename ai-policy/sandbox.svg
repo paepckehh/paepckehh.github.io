@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 410" width="360" height="410" role="img" aria-labelledby="t">
-<title id="t">Safety sign: days without an AI agent trying to escape its sandbox: 0</title>
+<title id="t">Safety sign: days without an AI agent trying to escape its sandbox incident: 0</title>
 <defs>
 <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="#2a2f3a"/>
@@ -22,7 +22,8 @@
 <text x="180" y="38" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="3" fill="#c62828">AI POLICY SAFETY BOARD</text>
 <g font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="20" text-anchor="middle" fill="#ffffff">
 <text x="180" y="100">DAYS WITHOUT AN AI AGENT</text>
-<text x="180" y="130">TRYING TO ESCAPE ITS SANDBOX</text>
+<text x="180" y="130">TRYING TO ESCAPE ITS</text>
+<text x="180" y="160">SANDBOX INCIDENT</text>
 </g>
 <rect x="26" y="182" width="308" height="132" rx="10" fill="#0b0d11"/>
 <rect x="32" y="188" width="296" height="120" rx="6" fill="url(#c)"/>
