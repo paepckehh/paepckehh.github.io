@@ -80,7 +80,7 @@ Every project subpage follows the same hand-written template. Match it exactly w
   - `DOWNLOAD`: GitHub releases URL (only if releases are published).
   - `README`: internal viewer link `/readme/?r=<project>` — renders the repo's HEAD README.md in the browser (see "README viewer" below; do not link GitHub blob URLs here).
   - `ARCHITECTURE`: internal viewer link `/readme/?r=<project>&doc=ARCHITECTURE` — only on pages whose repo really has an `ARCHITECTURE.md` (check `https://raw.githubusercontent.com/paepckehh/<project>/HEAD/ARCHITECTURE.md`).
-  - Non-Go projects (e.g. `nixos`) only have a `REPO` row.
+  - Non-Go projects (e.g. `nixos`) have a `REPO` row, plus `README` when the repo has one.
 - Footer link `<a href="https://paepcke.de"><span class="btn">[ home ]</span></a>`.
 
 Note: the old stray markup in `repo.sigs`/`repo.signatures` (malformed `<tr><td>REPO</td>`, leftover `</svg>`) was cleaned up when those pages were migrated to the standard template — keep edited pages clean.
