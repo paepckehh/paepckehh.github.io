@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="440" viewBox="0 0 1440 440" role="img" aria-labelledby="t">
-<title id="t">Gopher mascots and AI robot agents working hand in hand</title>
+<title id="t">Gopher mascots and AI robot agents working together on a shared holographic build screen</title>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
 <stop offset="0" stop-color="#081226"/>
@@ -94,7 +94,7 @@
 <rect x="663" y="26" width="114" height="26" rx="13" fill="#ffffff" fill-opacity=".07" stroke="#93c5fd" stroke-opacity=".35"/>
 <text x="720" y="44" font-size="11" font-weight="700" letter-spacing="3.2" fill="#9ec1ff">AI POLICY</text>
 <text x="720" y="102" font-size="46" font-weight="800" letter-spacing="6" fill="url(#titleFill)">GOPHERS &amp; AI AGENTS</text>
-<text x="720" y="134" font-size="15" font-weight="700" letter-spacing="4.4" fill="#7fa6e8">HAND IN HAND · SHIP FAST · STAY SAFE</text>
+<text x="720" y="134" font-size="15" font-weight="700" letter-spacing="4.4" fill="#7fa6e8">PAIR PROGRAMMING · SHIP FAST · STAY SAFE</text>
 <text x="720" y="422" font-size="12.5" font-weight="700" letter-spacing="3.4" fill="#82a5d8">TWO SPECIES · ONE TOOLCHAIN · ZERO ESCAPED SANDBOXES</text>
 </g>
 
@@ -106,52 +106,56 @@
 </g>
 
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M122 314 Q104 328 99 336" stroke="#0e7490" stroke-width="10"/>
+<path d="M122 314 Q104 328 99 336" stroke="#5dc9e2" stroke-width="6"/>
 <path d="M198 314 Q236 338 284 322" stroke="#0e7490" stroke-width="11"/>
 <path d="M198 314 Q236 338 284 322" stroke="#5dc9e2" stroke-width="6.5"/>
 <path d="M369 322 Q332 342 300 324" stroke="#0e7490" stroke-width="12"/>
 <path d="M369 322 Q332 342 300 324" stroke="#5dc9e2" stroke-width="7"/>
-<path d="M471 322 Q610 356 738 335" stroke="#0e7490" stroke-width="13"/>
-<path d="M471 322 Q610 356 738 335" stroke="#5dc9e2" stroke-width="7.5"/>
-<path d="M1029 320 L958 346 L774 334" stroke="#334155" stroke-width="12"/>
-<path d="M1029 320 L958 346 L774 334" stroke="#cbd5e1" stroke-width="7"/>
+<path d="M471 322 Q548 352 594 344" stroke="#0e7490" stroke-width="13"/>
+<path d="M471 322 Q548 352 594 344" stroke="#5dc9e2" stroke-width="7.5"/>
+<path d="M1029 320 L952 356 L892 345" stroke="#334155" stroke-width="12"/>
+<path d="M1029 320 L952 356 L892 345" stroke="#cbd5e1" stroke-width="7"/>
 <path d="M1151 320 L1192 344 L1220 330" stroke="#334155" stroke-width="11"/>
 <path d="M1151 320 L1192 344 L1220 330" stroke="#cbd5e1" stroke-width="6.5"/>
 <path d="M1252 306 Q1234 316 1242 328" stroke="#334155" stroke-width="11"/>
 <path d="M1252 306 Q1234 316 1242 328" stroke="#cbd5e1" stroke-width="6.5"/>
+<path d="M1352 306 Q1372 294 1370 278" stroke="#334155" stroke-width="10"/>
+<path d="M1352 306 Q1372 294 1370 278" stroke="#cbd5e1" stroke-width="6"/>
 </g>
 <g stroke="#334155" stroke-width="2.2">
-<circle cx="958" cy="346" r="7.5" fill="#94a3b8"/>
+<circle cx="950" cy="356" r="7.5" fill="#94a3b8"/>
 <circle cx="1192" cy="344" r="7" fill="#94a3b8"/>
 </g>
 
 <g transform="translate(160 372)">
 <use href="#gopherBody"/>
-<ellipse cx="-13" cy="-86" rx="9.5" ry="13" fill="#ffffff">
+<ellipse cx="-11" cy="-86" rx="9.5" ry="13" fill="#ffffff">
 <animate attributeName="ry" values="13;13;1.6;13" keyTimes="0;.9;.945;1" dur="5.4s" repeatCount="indefinite"/>
 </ellipse>
-<ellipse cx="13" cy="-86" rx="9.5" ry="13" fill="#ffffff">
+<ellipse cx="15" cy="-86" rx="9.5" ry="13" fill="#ffffff">
 <animate attributeName="ry" values="13;13;1.6;13" keyTimes="0;.9;.945;1" dur="5.4s" repeatCount="indefinite"/>
 </ellipse>
-<circle cx="-12.5" cy="-81" r="3.4" fill="#1f2937">
+<circle cx="-10.5" cy="-81" r="3.4" fill="#1f2937">
 <animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.9;.945;1" dur="5.4s" repeatCount="indefinite"/>
 </circle>
-<circle cx="13.5" cy="-81" r="3.4" fill="#1f2937">
+<circle cx="15.5" cy="-81" r="3.4" fill="#1f2937">
 <animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.9;.945;1" dur="5.4s" repeatCount="indefinite"/>
 </circle>
 </g>
 
 <g transform="translate(420 400) scale(1.35)">
 <use href="#gopherBody"/>
-<ellipse cx="-13" cy="-86" rx="9.5" ry="13" fill="#ffffff">
+<ellipse cx="-9" cy="-86" rx="9.5" ry="13" fill="#ffffff">
 <animate attributeName="ry" values="13;13;1.6;13" keyTimes="0;.93;.965;1" dur="7.1s" repeatCount="indefinite"/>
 </ellipse>
-<ellipse cx="13" cy="-86" rx="9.5" ry="13" fill="#ffffff">
+<ellipse cx="17" cy="-86" rx="9.5" ry="13" fill="#ffffff">
 <animate attributeName="ry" values="13;13;1.6;13" keyTimes="0;.93;.965;1" dur="7.1s" repeatCount="indefinite"/>
 </ellipse>
-<circle cx="-12.5" cy="-81" r="3.4" fill="#1f2937">
+<circle cx="-8" cy="-81" r="3.4" fill="#1f2937">
 <animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.93;.965;1" dur="7.1s" repeatCount="indefinite"/>
 </circle>
-<circle cx="13.5" cy="-81" r="3.4" fill="#1f2937">
+<circle cx="18" cy="-81" r="3.4" fill="#1f2937">
 <animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.93;.965;1" dur="7.1s" repeatCount="indefinite"/>
 </circle>
 </g>
@@ -159,10 +163,10 @@
 <g transform="translate(1090 400) scale(1.22)">
 <use href="#robotBody"/>
 <g fill="#67e8f9">
-<rect x="-20" y="-120" width="14" height="7" rx="3.5">
+<rect x="-25" y="-120" width="14" height="7" rx="3.5">
 <animate attributeName="opacity" values=".55;1;.55" dur="3.6s" repeatCount="indefinite"/>
 </rect>
-<rect x="6" y="-120" width="14" height="7" rx="3.5">
+<rect x="1" y="-120" width="14" height="7" rx="3.5">
 <animate attributeName="opacity" values=".55;1;.55" dur="3.6s" repeatCount="indefinite"/>
 </rect>
 </g>
@@ -172,23 +176,62 @@
 <g transform="translate(1302 372)">
 <use href="#robotBody"/>
 <g fill="#67e8f9">
-<rect x="-20" y="-120" width="14" height="7" rx="3.5">
+<rect x="-24" y="-120" width="14" height="7" rx="3.5">
 <animate attributeName="opacity" values="1;.5;1" dur="4.8s" repeatCount="indefinite"/>
 </rect>
-<rect x="6" y="-120" width="14" height="7" rx="3.5">
+<rect x="2" y="-120" width="14" height="7" rx="3.5">
 <animate attributeName="opacity" values="1;.5;1" dur="4.8s" repeatCount="indefinite"/>
 </rect>
 </g>
 <rect x="-8" y="-105" width="16" height="4" rx="2" fill="#22d3ee" opacity=".7"/>
 </g>
 
-<circle cx="752" cy="331" r="54" fill="url(#claspGlow)">
-<animate attributeName="opacity" values=".65;1;.65" dur="4.2s" repeatCount="indefinite"/>
-</circle>
-<circle cx="742" cy="334" r="13" fill="#5dc9e2" stroke="#0e7490" stroke-width="2.6"/>
-<g>
-<circle cx="760" cy="334" r="12.5" fill="#e2e8f0" stroke="#334155" stroke-width="2.4"/>
-<path d="M754 326 Q737 324 732 332 M754 342 Q737 344 732 336" fill="none" stroke="#e2e8f0" stroke-width="4.2" stroke-linecap="round"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M111 322 Q125 329 112 342" fill="none" stroke="#94a3b8" stroke-width="4"/>
+<rect x="85" y="313" width="27" height="31" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="2.2"/>
+<path d="M85 321 H112" stroke="#94a3b8" stroke-width="1.8"/>
+<ellipse cx="98.5" cy="319" rx="10.5" ry="3.4" fill="#7c4a21"/>
+<path d="M92 332 Q98 328 105 332" fill="none" stroke="#cbd5e1" stroke-width="2.2"/>
+<circle cx="100" cy="338" r="9.5" fill="#5dc9e2" stroke="#0e7490" stroke-width="2.2"/>
+</g>
+<g stroke-linejoin="round" stroke-linecap="round">
+<rect x="1362" y="264" width="20" height="18" rx="7" fill="#e2e8f0" stroke="#334155" stroke-width="2.2"/>
+<g filter="url(#glow)">
+<rect x="1358" y="230" width="32" height="32" rx="9" fill="#22c55e" stroke="#86efac" stroke-width="2"/>
+<path d="M1366 246 L1373 253 L1383 240" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round"/>
+</g>
+</g>
+
+<ellipse cx="752" cy="356" rx="162" ry="34" fill="url(#claspGlow)">
+<animate attributeName="opacity" values=".6;1;.6" dur="4.2s" repeatCount="indefinite"/>
+</ellipse>
+<g stroke-linejoin="round" stroke-linecap="round">
+<rect x="596" y="232" width="312" height="134" rx="16" fill="#051526" fill-opacity=".95" stroke="#22d3ee" stroke-opacity=".7" stroke-width="2"/>
+<path d="M596 258 H908" stroke="#1e4a63" stroke-width="2"/>
+<circle cx="615" cy="245" r="3.2" fill="#f87171"/>
+<circle cx="630" cy="245" r="3.2" fill="#fbbf24"/>
+<circle cx="645" cy="245" r="3.2" fill="#4ade80"/>
+<text x="676" y="249" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.6" fill="#67e8f9">build.log</text>
+<rect x="617" y="268" width="70" height="6" rx="3" fill="#7dd3fc"/>
+<rect x="696" y="268" width="126" height="6" rx="3" fill="#94a3b8"/>
+<rect x="617" y="284" width="48" height="6" rx="3" fill="#7dd3fc"/>
+<rect x="674" y="284" width="83" height="6" rx="3" fill="#94a3b8"/>
+<rect x="766" y="284" width="54" height="6" rx="3" fill="#64748b"/>
+<rect x="634" y="300" width="62" height="6" rx="3" fill="#64748b"/>
+<rect x="704" y="300" width="94" height="6" rx="3" fill="#7dd3fc"/>
+<path d="M617 320 L628 329 L651 307" fill="none" stroke="#4ade80" stroke-width="4.4"/>
+<text x="666" y="329" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#86efac">race-clean · 0 fails</text>
+<rect x="617" y="340" width="108" height="6" rx="3" fill="#22d3ee" fill-opacity=".75">
+<animate attributeName="width" values="108;190;108" dur="6s" repeatCount="indefinite"/>
+</rect>
+<rect x="735" y="340" width="9" height="6" rx="3" fill="#ffffff">
+<animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+</rect>
+</g>
+<circle cx="601" cy="344" r="12.5" fill="#5dc9e2" stroke="#0e7490" stroke-width="2.4"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+<rect x="894" y="333" width="34" height="21" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2.4"/>
+<path d="M900 340 Q884 344 881 349" fill="none" stroke="#e2e8f0" stroke-width="4"/>
 </g>
 <circle cx="294" cy="324" r="11.5" fill="#5dc9e2" stroke="#0e7490" stroke-width="2.4"/>
 <circle cx="288" cy="322" r="10.5" fill="#5dc9e2" stroke="#0e7490" stroke-width="2.4"/>
@@ -213,15 +256,21 @@
 </g>
 </g>
 <g fill="#bae6fd">
+<g transform="translate(-146 16)">
 <path d="M700 276 L702.4 283.6 L710 286 L702.4 288.4 L700 296 L697.6 288.4 L690 286 L697.6 283.6 Z">
 <animate attributeName="opacity" values=".25;.95;.25" dur="5s" repeatCount="indefinite"/>
 </path>
+</g>
+<g transform="translate(144 0)">
 <path d="M810 262 L812 267.8 L818 270 L812 272.2 L810 278 L808 272.2 L802 270 L808 267.8 Z">
 <animate attributeName="opacity" values=".95;.2;.95" dur="6.4s" repeatCount="indefinite"/>
 </path>
+</g>
+<g transform="translate(84 90)">
 <path d="M668 300 L669.8 305.6 L675 307.5 L669.8 309.4 L668 315 L666.2 309.4 L661 307.5 L666.2 305.6 Z">
 <animate attributeName="opacity" values=".4;1;.4" dur="4.4s" repeatCount="indefinite"/>
 </path>
+</g>
 </g>
 </g>
 <rect x="1" y="1" width="1438" height="438" rx="26" fill="none" stroke="#93c5fd" stroke-opacity=".16" stroke-width="1.6"/>
