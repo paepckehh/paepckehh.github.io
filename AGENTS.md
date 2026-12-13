@@ -52,7 +52,8 @@ IE6RYZ-S3-DLPR3X-RH-QNPPWOXXCB          HQ signature/key blob
 IE6RYZ-S3-DLPR3X-RH-QNPPWOXXCB.signify.pub  signify public key
 <project>/index.html    one landing page per Go project (51 of them)
 keys/                   has both index.html (project page) and the raw `keys` file
-ai-policy/              humor page: three safety-sign counters (code.svg, sandbox.svg, team.svg + own css)
+ai-policy/              humor page: three safety-sign counters (code.svg, sandbox.svg, team.svg),
+                        wide hero banner with gopher and AI-agent mascots (hero.svg), own css
 squidr-examples/        example squidr reports (dns.html, tls.html, url.html)
 readme/index.html       client-side markdown viewer (?r=<project>[&doc=ARCHITECTURE]) - standard template + /md/ assets
 md/                     vendored renderer libs: marked.min.js, purify.min.js, hljs.min.js,

@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="440" viewBox="0 0 1440 440" role="img" aria-labelledby="t">
+<title id="t">Gopher mascots and AI robot agents working hand in hand</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#081226"/>
+<stop offset=".55" stop-color="#0b1e42"/>
+<stop offset="1" stop-color="#060f22"/>
+</linearGradient>
+<radialGradient id="haloBlue" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#3367d5" stop-opacity=".8"/>
+<stop offset="1" stop-color="#3367d5" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="haloViolet" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#8b5cf6" stop-opacity=".55"/>
+<stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="haloCyan" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#22d3ee" stop-opacity=".5"/>
+<stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="titleFill" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#9ee7ff"/>
+<stop offset=".42" stop-color="#ffffff"/>
+<stop offset=".74" stop-color="#a5b4fc"/>
+<stop offset="1" stop-color="#67e8f9"/>
+</linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#dfe7f1"/>
+<stop offset=".55" stop-color="#b6c2d1"/>
+<stop offset="1" stop-color="#8494a8"/>
+</linearGradient>
+<radialGradient id="claspGlow" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#bae6fd" stop-opacity=".7"/>
+<stop offset=".5" stop-color="#22d3ee" stop-opacity=".26"/>
+<stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+<circle cx="1.5" cy="1.5" r="1.5" fill="#93c5fd" opacity=".13"/>
+</pattern>
+<clipPath id="card">
+<rect width="1440" height="440" rx="26"/>
+</clipPath>
+<filter id="blurBig" x="-70%" y="-70%" width="240%" height="240%">
+<feGaussianBlur stdDeviation="46"/>
+</filter>
+<filter id="blurSoft" x="-70%" y="-70%" width="240%" height="240%">
+<feGaussianBlur stdDeviation="5"/>
+</filter>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="4" result="b"/>
+<feMerge>
+<feMergeNode in="b"/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
+<g id="gopherBody" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="-20" cy="2" rx="15" ry="6" fill="#0e7490"/>
+<ellipse cx="20" cy="2" rx="15" ry="6" fill="#0e7490"/>
+<path d="M-34 -74 Q-42 -128 0 -128 Q42 -128 34 -74 L40 -20 Q40 0 20 0 H-20 Q-40 0 -40 -20 Z" fill="#5dc9e2" stroke="#0e7490" stroke-width="2.6"/>
+<circle cx="-32" cy="-118" r="8" fill="#f9a8d4" stroke="#0e7490" stroke-width="2.2"/>
+<circle cx="32" cy="-118" r="8" fill="#f9a8d4" stroke="#0e7490" stroke-width="2.2"/>
+<ellipse cx="0" cy="-22" rx="25" ry="20" fill="#d4f4fb"/>
+<ellipse cx="0" cy="-76" rx="5.5" ry="3.5" fill="#0e7490"/>
+<path d="M-5.5 -71 H0 V-58 H-5.5 Z M0 -71 H5.5 V-58 H0 Z" fill="#ffffff" stroke="#0e7490" stroke-width="1.6"/>
+</g>
+<g id="robotBody" stroke-linejoin="round" stroke-linecap="round">
+<rect x="-46" y="-14" width="34" height="16" rx="7" fill="#64748b" stroke="#334155" stroke-width="2.4"/>
+<rect x="12" y="-14" width="34" height="16" rx="7" fill="#64748b" stroke="#334155" stroke-width="2.4"/>
+<rect x="-26" y="-22" width="16" height="14" rx="5" fill="#94a3b8" stroke="#334155" stroke-width="2.2"/>
+<rect x="10" y="-22" width="16" height="14" rx="5" fill="#94a3b8" stroke="#334155" stroke-width="2.2"/>
+<rect x="-52" y="-86" width="104" height="74" rx="20" fill="url(#steel)" stroke="#334155" stroke-width="2.6"/>
+<rect x="-27" y="-70" width="54" height="34" rx="9" fill="#0b1220" stroke="#1e293b" stroke-width="2"/>
+<path d="M-18 -53 H-9 L-5 -62 L1 -45 L6 -53 H18" fill="none" stroke="#22d3ee" stroke-width="2.2"/>
+<circle cx="-50" cy="-66" r="9" fill="#cbd5e1" stroke="#334155" stroke-width="2.2"/>
+<circle cx="50" cy="-66" r="9" fill="#cbd5e1" stroke="#334155" stroke-width="2.2"/>
+<rect x="-12" y="-96" width="24" height="16" rx="5" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+<path d="M0 -158 V-140" stroke="#334155" stroke-width="3.4"/>
+<circle cx="0" cy="-162" r="6" fill="#67e8f9" stroke="#0e7490" stroke-width="2"/>
+<rect x="-40" y="-142" width="80" height="58" rx="20" fill="url(#steel)" stroke="#334155" stroke-width="2.6"/>
+<rect x="-29" y="-130" width="58" height="30" rx="13" fill="#0b1220" stroke="#1e293b" stroke-width="2"/>
+</g>
+</defs>
+
+<g clip-path="url(#card)">
+<rect width="1440" height="440" fill="url(#bg)"/>
+<rect width="1440" height="440" fill="url(#dots)"/>
+<g filter="url(#blurBig)">
+<ellipse cx="180" cy="130" rx="300" ry="180" fill="url(#haloBlue)"/>
+<ellipse cx="1290" cy="120" rx="300" ry="180" fill="url(#haloViolet)"/>
+<ellipse cx="720" cy="430" rx="520" ry="150" fill="url(#haloCyan)"/>
+</g>
+
+<g font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+<rect x="663" y="26" width="114" height="26" rx="13" fill="#ffffff" fill-opacity=".07" stroke="#93c5fd" stroke-opacity=".35"/>
+<text x="720" y="44" font-size="11" font-weight="700" letter-spacing="3.2" fill="#9ec1ff">AI POLICY</text>
+<text x="720" y="102" font-size="46" font-weight="800" letter-spacing="6" fill="url(#titleFill)">GOPHERS &amp; AI AGENTS</text>
+<text x="720" y="134" font-size="15" font-weight="700" letter-spacing="4.4" fill="#7fa6e8">HAND IN HAND · SHIP FAST · STAY SAFE</text>
+<text x="720" y="422" font-size="12.5" font-weight="700" letter-spacing="3.4" fill="#82a5d8">TWO SPECIES · ONE TOOLCHAIN · ZERO ESCAPED SANDBOXES</text>
+</g>
+
+<g filter="url(#blurSoft)" fill="#030913" opacity=".65">
+<ellipse cx="160" cy="377" rx="46" ry="8"/>
+<ellipse cx="420" cy="404" rx="64" ry="10"/>
+<ellipse cx="1090" cy="404" rx="70" ry="10"/>
+<ellipse cx="1302" cy="377" rx="46" ry="8"/>
+</g>
+
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M198 314 Q236 338 284 322" stroke="#0e7490" stroke-width="11"/>
+<path d="M198 314 Q236 338 284 322" stroke="#5dc9e2" stroke-width="6.5"/>
+<path d="M369 322 Q332 342 300 324" stroke="#0e7490" stroke-width="12"/>
+<path d="M369 322 Q332 342 300 324" stroke="#5dc9e2" stroke-width="7"/>
+<path d="M471 322 Q610 356 738 335" stroke="#0e7490" stroke-width="13"/>
+<path d="M471 322 Q610 356 738 335" stroke="#5dc9e2" stroke-width="7.5"/>
+<path d="M1029 320 L958 346 L774 334" stroke="#334155" stroke-width="12"/>
+<path d="M1029 320 L958 346 L774 334" stroke="#cbd5e1" stroke-width="7"/>
+<path d="M1151 320 L1192 344 L1220 330" stroke="#334155" stroke-width="11"/>
+<path d="M1151 320 L1192 344 L1220 330" stroke="#cbd5e1" stroke-width="6.5"/>
+<path d="M1252 306 Q1234 316 1242 328" stroke="#334155" stroke-width="11"/>
+<path d="M1252 306 Q1234 316 1242 328" stroke="#cbd5e1" stroke-width="6.5"/>
+</g>
+<g stroke="#334155" stroke-width="2.2">
+<circle cx="958" cy="346" r="7.5" fill="#94a3b8"/>
+<circle cx="1192" cy="344" r="7" fill="#94a3b8"/>
+</g>
+
+<g transform="translate(160 372)">
+<use href="#gopherBody"/>
+<ellipse cx="-13" cy="-86" rx="9.5" ry="13" fill="#ffffff">
+<animate attributeName="ry" values="13;13;1.6;13" keyTimes="0;.9;.945;1" dur="5.4s" repeatCount="indefinite"/>
+</ellipse>
+<ellipse cx="13" cy="-86" rx="9.5" ry="13" fill="#ffffff">
+<animate attributeName="ry" values="13;13;1.6;13" keyTimes="0;.9;.945;1" dur="5.4s" repeatCount="indefinite"/>
+</ellipse>
+<circle cx="-12.5" cy="-81" r="3.4" fill="#1f2937">
+<animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.9;.945;1" dur="5.4s" repeatCount="indefinite"/>
+</circle>
+<circle cx="13.5" cy="-81" r="3.4" fill="#1f2937">
+<animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.9;.945;1" dur="5.4s" repeatCount="indefinite"/>
+</circle>
+</g>
+
+<g transform="translate(420 400) scale(1.35)">
+<use href="#gopherBody"/>
+<ellipse cx="-13" cy="-86" rx="9.5" ry="13" fill="#ffffff">
+<animate attributeName="ry" values="13;13;1.6;13" keyTimes="0;.93;.965;1" dur="7.1s" repeatCount="indefinite"/>
+</ellipse>
+<ellipse cx="13" cy="-86" rx="9.5" ry="13" fill="#ffffff">
+<animate attributeName="ry" values="13;13;1.6;13" keyTimes="0;.93;.965;1" dur="7.1s" repeatCount="indefinite"/>
+</ellipse>
+<circle cx="-12.5" cy="-81" r="3.4" fill="#1f2937">
+<animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.93;.965;1" dur="7.1s" repeatCount="indefinite"/>
+</circle>
+<circle cx="13.5" cy="-81" r="3.4" fill="#1f2937">
+<animate attributeName="opacity" values="1;1;0;1" keyTimes="0;.93;.965;1" dur="7.1s" repeatCount="indefinite"/>
+</circle>
+</g>
+
+<g transform="translate(1090 400) scale(1.22)">
+<use href="#robotBody"/>
+<g fill="#67e8f9">
+<rect x="-20" y="-120" width="14" height="7" rx="3.5">
+<animate attributeName="opacity" values=".55;1;.55" dur="3.6s" repeatCount="indefinite"/>
+</rect>
+<rect x="6" y="-120" width="14" height="7" rx="3.5">
+<animate attributeName="opacity" values=".55;1;.55" dur="3.6s" repeatCount="indefinite"/>
+</rect>
+</g>
+<rect x="-8" y="-105" width="16" height="4" rx="2" fill="#22d3ee" opacity=".7"/>
+</g>
+
+<g transform="translate(1302 372)">
+<use href="#robotBody"/>
+<g fill="#67e8f9">
+<rect x="-20" y="-120" width="14" height="7" rx="3.5">
+<animate attributeName="opacity" values="1;.5;1" dur="4.8s" repeatCount="indefinite"/>
+</rect>
+<rect x="6" y="-120" width="14" height="7" rx="3.5">
+<animate attributeName="opacity" values="1;.5;1" dur="4.8s" repeatCount="indefinite"/>
+</rect>
+</g>
+<rect x="-8" y="-105" width="16" height="4" rx="2" fill="#22d3ee" opacity=".7"/>
+</g>
+
+<circle cx="752" cy="331" r="54" fill="url(#claspGlow)">
+<animate attributeName="opacity" values=".65;1;.65" dur="4.2s" repeatCount="indefinite"/>
+</circle>
+<circle cx="742" cy="334" r="13" fill="#5dc9e2" stroke="#0e7490" stroke-width="2.6"/>
+<g>
+<circle cx="760" cy="334" r="12.5" fill="#e2e8f0" stroke="#334155" stroke-width="2.4"/>
+<path d="M754 326 Q737 324 732 332 M754 342 Q737 344 732 336" fill="none" stroke="#e2e8f0" stroke-width="4.2" stroke-linecap="round"/>
+</g>
+<circle cx="294" cy="324" r="11.5" fill="#5dc9e2" stroke="#0e7490" stroke-width="2.4"/>
+<circle cx="288" cy="322" r="10.5" fill="#5dc9e2" stroke="#0e7490" stroke-width="2.4"/>
+<g>
+<rect x="1216" y="319" width="28" height="22" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2.4"/>
+<rect x="1234" y="318" width="26" height="21" rx="9" fill="#dfe7f1" stroke="#334155" stroke-width="2.4"/>
+<path d="M1241 326 Q1231 330 1233 336" stroke="#64748b" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+</g>
+
+<g filter="url(#glow)">
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="6.5s" repeatCount="indefinite"/>
+<path d="M752 146 L781 158 V185 Q781 207 752 217 Q723 207 723 185 V158 Z" fill="#0ea5e9" fill-opacity=".92" stroke="#7dd3fc" stroke-width="2.4"/>
+<path d="M738 182 L748 192 L769 169" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(670 202)">
+<g fill="none" stroke="#7dd3fc" stroke-width="2.6">
+<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+<circle r="9"/>
+<path d="M0 -14 V-9 M0 9 V14 M-14 0 H-9 M9 0 H14 M-10 -10 L-6.4 -6.4 M6.4 6.4 L10 10 M-10 10 L-6.4 6.4 M6.4 -6.4 L10 -10"/>
+</g>
+</g>
+<g fill="#bae6fd">
+<path d="M700 276 L702.4 283.6 L710 286 L702.4 288.4 L700 296 L697.6 288.4 L690 286 L697.6 283.6 Z">
+<animate attributeName="opacity" values=".25;.95;.25" dur="5s" repeatCount="indefinite"/>
+</path>
+<path d="M810 262 L812 267.8 L818 270 L812 272.2 L810 278 L808 272.2 L802 270 L808 267.8 Z">
+<animate attributeName="opacity" values=".95;.2;.95" dur="6.4s" repeatCount="indefinite"/>
+</path>
+<path d="M668 300 L669.8 305.6 L675 307.5 L669.8 309.4 L668 315 L666.2 309.4 L661 307.5 L666.2 305.6 Z">
+<animate attributeName="opacity" values=".4;1;.4" dur="4.4s" repeatCount="indefinite"/>
+</path>
+</g>
+</g>
+<rect x="1" y="1" width="1438" height="438" rx="26" fill="none" stroke="#93c5fd" stroke-opacity=".16" stroke-width="1.6"/>
+</svg>
