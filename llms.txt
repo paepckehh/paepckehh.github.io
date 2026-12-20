@@ -35,11 +35,13 @@
 - [lockssl](https://paepcke.de/lockssl/): OpenSSL (legacy branch OpenSSL_1_1_1) patchset to remove broken/weak ciphers, remove version leaks and reorder cipher and kex algos. Repo: https://github.com/paepckehh/lockssl.
 - [logsec](https://paepcke.de/logsec/): keep log write / console access after chroot / privilege drop (lib/api). Docs: https://pkg.go.dev/paepcke.de/logsec. Repo: https://github.com/paepckehh/logsec.
 - [npad](https://paepcke.de/npad/): WebAPP (pastebin) to share, exchange and analyze secrets, keys, certificates and code in a secure way (app/lib/api). Install: `go install paepcke.de/npad/cmd/npad@latest`. Docs: https://pkg.go.dev/paepcke.de/npad. Repo: https://github.com/paepckehh/npad.
+- [pcscid](https://paepcke.de/pcscid/): stable card and reader identifiers from pcscd smart card scans, with loopback HTTP bridge and SSHSIG signed output (app/lib/api). Install: `go install paepcke.de/pcscid/cmd/pcscid@latest`. Docs: https://pkg.go.dev/paepcke.de/pcscid. Repo: https://github.com/paepckehh/pcscid.
 - [repo.signatures](https://paepcke.de/repo.signatures/): signed git repo states as proof / tracker / workaround for the git sha1 issue. Repository currently not public.
 - [repo.sigs](https://paepcke.de/repo.sigs/): selected signed git repo states as proof / tracker (companion of repo.signatures). Repository currently not public.
 - [signify](https://paepcke.de/signify/): use application managed secrets (HSM, Token, KDF, any deterministic secret) to manage keys and generate, sign & verify OpenBSD signify compatible signatures (lib/api). Docs: https://pkg.go.dev/paepcke.de/signify. Repo: https://github.com/paepckehh/signify.
 - [sphincs](https://paepcke.de/sphincs/): SPHINCS+ (experimental) post-quantum secure signatures - blake3 based hypertree (lib/api). Docs: https://pkg.go.dev/paepcke.de/sphincs. Repo: https://github.com/paepckehh/sphincs.
 - [yopass-ng](https://paepcke.de/yopass-ng/): Yopass-NG, selfhosted secret sharing service, as convenient, all-in-one embedded, multilingual, hardened single binary. Install: `go install paepcke.de/yopass-ng/cmd/yopass-ng@latest`. Docs: https://pkg.go.dev/paepcke.de/yopass-ng. Repo: https://github.com/paepckehh/yopass-ng.
+- [yubiguard](https://paepcke.de/yubiguard/): WireGuard client whose private key is derived from a YubiKey and kept in memory only, never written to disk. Install: `go install paepcke.de/yubiguard/cmd/yubiguard@latest`. Docs: https://pkg.go.dev/paepcke.de/yubiguard. Repo: https://github.com/paepckehh/yubiguard.
 
 ## DNS, TLS & network analysis
 
@@ -62,6 +64,7 @@
 
 - [appliance-builder](https://paepcke.de/appliance-builder/): FreeBSD (security) appliance builder. Repo: https://github.com/paepckehh/appliance-builder.
 - [fsdd](https://paepcke.de/fsdd/): deduplicate data via hardlinks, analyze drive status, prepare & optimize filesystems (app/lib/api). Install: `go install paepcke.de/fsdd/cmd/fsdd@latest`. Docs: https://pkg.go.dev/paepcke.de/fsdd. Repo: https://github.com/paepckehh/fsdd.
+- [goproxy](https://paepcke.de/goproxy/): local-first, checksum-verifying Go module proxy with disk archive, neighbour caches and live dashboard. Install: `go install paepcke.de/goproxy/cmd/goproxy@latest`. Docs: https://pkg.go.dev/paepcke.de/goproxy. Repo: https://github.com/paepckehh/goproxy.
 - [lteinfo](https://paepcke.de/lteinfo/): detailed information about your Huawei E3372/E3372v153/E5572C status, connectivity, provider, sim (app/lib/api). Install: `go install paepcke.de/lteinfo/cmd/lteinfo@latest`. Docs: https://pkg.go.dev/paepcke.de/lteinfo. Repo: https://github.com/paepckehh/lteinfo.
 - [matrix-log-chat](https://paepcke.de/matrix-log-chat/): stream (filtered-) log files to a Matrix chat room. Install: `go install paepcke.de/matrix-log-chat@latest`. Docs: https://pkg.go.dev/paepcke.de/matrix-log-chat. Repo: https://github.com/paepckehh/matrix-log-chat.
 - [nixos](https://paepcke.de/nixos/): "your entire company, as a service": NixOS nix flakes (non-Go link page). Repo: https://github.com/paepckehh/nixos.
