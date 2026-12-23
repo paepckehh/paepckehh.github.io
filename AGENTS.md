@@ -4,10 +4,12 @@ Guide for agents working in the `paepckehh.github.io` repository.
 
 > ## FIXED REQUIREMENT — EVERY CHANGE, NO EXCEPTIONS
 >
-> Before a task or change is considered done, all five steps below MUST be completed
+> Before a task or change is considered done, all steps below MUST be completed
 > in this exact order. Skipping or reordering any step is a failure.
-> 1. **Commit** — `git add . && git commit -m '<message>'`.
-> 2. **Tag** — bump the patch segment only: the result is `v0.0.<N+1>`. Never move, delete, or reuse an existing tag.
+> 1. **Sync version** — update `<span id="ver">` in `index.html` to the new tag.
+> 2. **Commit** — `git add . && git commit -m '<message>'`.
+> 3. **Tag** — bump the patch segment only: the result is `v0.1.<N+1>`. Never move, delete, or reuse an existing tag.
+> 4. **Push** — `git push && git push --tags`.
 
 
 ## What this repository is
@@ -50,6 +52,10 @@ paepcke.keys            raw SSH public key (ed25519)
 paepcke.keys.hqs        HQS-signed version of paepcke.keys
 IE6RYZ-S3-DLPR3X-RH-QNPPWOXXCB          HQ signature/key blob
 IE6RYZ-S3-DLPR3X-RH-QNPPWOXXCB.signify.pub  signify public key
+README.md               repo description
+llms.txt                llmstxt.org index of the site and all listed projects
+sitemap.xml             XML sitemap of the public pages
+robots.txt              crawler policy, points to sitemap.xml
 <project>/index.html    one landing page per Go project (51 of them)
 keys/                   has both index.html (project page) and the raw `keys` file
 ai-policy/              humor page: three safety-sign counters (code.svg, sandbox.svg, team.svg),
@@ -89,7 +95,8 @@ Note: the old stray markup in `repo.sigs`/`repo.signatures` (malformed `<tr><td>
 
 1. Create `<project>/index.html` from the template above (copy a similar existing page, e.g. `aiagent/index.html` for a CLI, `nixos/index.html` for a non-Go repo; keep the `/page.css` link and strict CSP meta).
 2. Add a `<a href="<project>"><span class="btn"><project></span></a>` entry to `index.html` in the correct alphabetical section (`[ A ]`, `[ C ]`, ...). Sections are letter-ranged; place the button in the right group.
-3. No other wiring is needed — GitHub Pages serves the subdir automatically.
+3. Add the project entry to `llms.txt` and its URL to `sitemap.xml`.
+4. No other wiring is needed — GitHub Pages serves the subdir automatically.
 
 ## README viewer (`/readme/?r=<project>`)
 
@@ -104,7 +111,7 @@ The page CSP allows `connect-src https://raw.githubusercontent.com` and external
 ## Root index.html gotchas
 
 - Sections are grouped by letter ranges (`[ A ]`, `[ C ]`, `[ D ]`, `[ F - G ]`, `[ H - L ]`, `[ M - N ]`, `[ O - R ]`, `[ S ]`, `[ T - Z ]`). Match the existing grouping when inserting a new entry; ranges are not strict single letters.
-- `signify` is listed **twice** in `[ S ]` (duplicate button). This appears intentional/legacy — leave it unless asked.
+- Keep buttons within each section in alphabetical order.
 
 ## Personal / key material at root
 

@@ -151,7 +151,11 @@
         a.href = '/readme/?r=' + repo + fragment;
       } else if (name === DOCS.ARCHITECTURE.names[0].toUpperCase()) {
         a.href = '/readme/?r=' + repo + '&doc=ARCHITECTURE' + fragment;
+      } else {
+        return;
       }
+      a.removeAttribute('target');
+      a.removeAttribute('rel');
     });
   }
 

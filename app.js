@@ -142,6 +142,7 @@ return;
 }
 const tiles = visibleTiles();
 if (tiles.length === 0) return;
+if (document.activeElement === input && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) return;
 if (!active && document.activeElement !== input) return;
 let idx = active ? tiles.indexOf(active) : -1;
 switch (e.key) {

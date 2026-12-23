@@ -7,6 +7,7 @@
 - [Project index](https://paepcke.de/): A-Z directory of all projects, each linking to its landing page.
 - [Impressum / contact](https://paepcke.de/imp.html): German legal disclosure and contact information (same content as [contact page](https://paepcke.de/contact.html)).
 - [AI policy](https://paepcke.de/ai-policy/): humor page with three safety-sign style counters, not a policy document.
+- [Sitemap](https://paepcke.de/sitemap.xml): XML sitemap of the public pages.
 - [security.txt](https://paepcke.de/.well-known/security.txt): RFC 9116 security contact information.
 - [SSH key transparency log](https://paepcke.de/keys): published SSH public keys and signatures (see the `keys` and `gitkeys` projects below).
 
@@ -67,6 +68,7 @@
 - [goproxy](https://paepcke.de/goproxy/): local-first, checksum-verifying Go module proxy with disk archive, neighbour caches and live dashboard. Install: `go install paepcke.de/goproxy/cmd/goproxy@latest`. Docs: https://pkg.go.dev/paepcke.de/goproxy. Repo: https://github.com/paepckehh/goproxy.
 - [lteinfo](https://paepcke.de/lteinfo/): detailed information about your Huawei E3372/E3372v153/E5572C status, connectivity, provider, sim (app/lib/api). Install: `go install paepcke.de/lteinfo/cmd/lteinfo@latest`. Docs: https://pkg.go.dev/paepcke.de/lteinfo. Repo: https://github.com/paepckehh/lteinfo.
 - [matrix-log-chat](https://paepcke.de/matrix-log-chat/): stream (filtered-) log files to a Matrix chat room. Install: `go install paepcke.de/matrix-log-chat@latest`. Docs: https://pkg.go.dev/paepcke.de/matrix-log-chat. Repo: https://github.com/paepckehh/matrix-log-chat.
+- [mindstore](https://paepcke.de/mindstore/): single-binary shared knowledge tree with public read, OIDC-gated writes, full-text search, live updates and a grounded AI ask bar. Install: `go install paepcke.de/mindstore/cmd/mindstore@latest`. Docs: https://pkg.go.dev/paepcke.de/mindstore. Repo: https://github.com/paepckehh/mindstore.
 - [nixos](https://paepcke.de/nixos/): "your entire company, as a service": NixOS nix flakes (non-Go link page). Repo: https://github.com/paepckehh/nixos.
 - [opnborg](https://paepcke.de/opnborg/): selfhost OPNsense and UniFi configuration management & backup portal (written in Go, usable via webui, CLI tool, daemon, API or Go library). Install: `go install paepcke.de/opnborg/cmd/opnborg@latest`. Docs: https://pkg.go.dev/paepcke.de/opnborg. Repo: https://github.com/paepckehh/opnborg.
 - [solaredge_exporter](https://paepcke.de/solaredge_exporter/): Prometheus SolarEdge exporter. Install: `go install paepcke.de/solaredge_exporter/cmd/solaredge_exporter@latest`. Docs: https://pkg.go.dev/paepcke.de/solaredge_exporter. Repo: https://github.com/paepckehh/solaredge_exporter.
